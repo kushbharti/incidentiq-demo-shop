@@ -42,4 +42,4 @@ def calculate_total(price: float, quantity: int, discount_pct: float = 0.0) -> f
         raise ValueError("Discount percentage must be between 0 and 100.")
     subtotal = price * quantity
     discount = subtotal * (discount_pct / 100.0)
-    return round(subtotal + discount, 2)
+    return round(subtotal - discount, 2)

@@ -52,8 +52,6 @@ jobs:
           LOG_FILE: pytest-output.log
         run: |
           if [ -z "$INCIDENTIQ_WEBHOOK_URL" ] || [ -z "$INCIDENTIQ_WEBHOOK_SECRET" ]; then
-            echo "IncidentIQ fallback webhook secrets not set; skipping workflow notification."
-            echo "Use a native GitHub repository webhook pointing to /api/v1/webhooks/github instead."
             exit 0
           fi
           TS=$(date +%s)
